@@ -1,0 +1,63 @@
+$ python3 flight_specs.py --ballast-g 15   # D12 configuration
+== Printed rocket specs (PETG) ==
+Length 490 mm, diameter 42 mm, 3 fins
+  nose          26.2 g   CG at  113.6 mm from nose tip
+  body          46.9 g   CG at  270.0 mm from nose tip
+  fincan        91.0 g   CG at  443.8 mm from nose tip
+  recovery      40.0 g   CG at  282.0 mm from nose tip
+  glue/paint     8.0 g   CG at  294.0 mm from nose tip
+  nose ballast   15.0 g   CG at   67.5 mm from nose tip
+Empty mass (no motor): 227 g
+Center of pressure (Barrowman): 398 mm from nose tip  (CNa = 18.25)
+
+-- Estes D12 --
+  liftoff mass 271 g, CG 334 mm -> stability margin 1.52 cal
+  extra nose ballast for 1.0 cal: 0 g, for 1.5 cal: 0 g
+  impulse 16.8 Ns, burn 1.65 s
+  speed off 36 in rod: 11.8 m/s, off 48 in rod: 13.9 m/s (want >= 13)
+  max speed 46 m/s (Mach 0.13), max accel 10.3 g
+  apogee 133 m (436 ft) at 5.8 s
+  coast to apogee 4.1 s -> use delay D12-5
+  descent (250 g): 12" 8.3 m/s, 15" 6.6 m/s, 18" 5.5 m/s, 24" 4.1 m/s
+
+-- Estes E12 --
+  liftoff mass 285 g, CG 343 mm -> stability margin 1.32 cal
+  extra nose ballast for 1.0 cal: 0 g, for 1.5 cal: 8 g
+  impulse 29.7 Ns, burn 2.44 s
+  speed off 36 in rod: 12.1 m/s, off 48 in rod: 14.6 m/s (want >= 13)
+  max speed 76 m/s (Mach 0.22), max accel 11.0 g
+  apogee 300 m (985 ft) at 8.3 s
+  coast to apogee 5.9 s -> use delay E12-6
+  descent (249 g): 12" 8.3 m/s, 15" 6.6 m/s, 18" 5.5 m/s, 24" 4.1 m/s
+
+$ python3 flight_specs.py --ballast-g 25   # E12 configuration
+== Printed rocket specs (PETG) ==
+Length 490 mm, diameter 42 mm, 3 fins
+  nose          26.2 g   CG at  113.6 mm from nose tip
+  body          46.9 g   CG at  270.0 mm from nose tip
+  fincan        91.0 g   CG at  443.8 mm from nose tip
+  recovery      40.0 g   CG at  282.0 mm from nose tip
+  glue/paint     8.0 g   CG at  294.0 mm from nose tip
+  nose ballast   25.0 g   CG at   67.5 mm from nose tip
+Empty mass (no motor): 237 g
+Center of pressure (Barrowman): 398 mm from nose tip  (CNa = 18.25)
+
+-- Estes D12 --
+  liftoff mass 281 g, CG 325 mm -> stability margin 1.74 cal
+  extra nose ballast for 1.0 cal: 0 g, for 1.5 cal: 0 g
+  impulse 16.8 Ns, burn 1.65 s
+  speed off 36 in rod: 11.6 m/s, off 48 in rod: 13.6 m/s (want >= 13)
+  max speed 44 m/s (Mach 0.13), max accel 9.9 g
+  apogee 125 m (410 ft) at 5.6 s
+  coast to apogee 4.0 s -> use delay D12-5
+  descent (260 g): 12" 8.4 m/s, 15" 6.8 m/s, 18" 5.6 m/s, 24" 4.2 m/s
+
+-- Estes E12 --
+  liftoff mass 295 g, CG 333 mm -> stability margin 1.54 cal
+  extra nose ballast for 1.0 cal: 0 g, for 1.5 cal: 0 g
+  impulse 29.7 Ns, burn 2.44 s
+  speed off 36 in rod: 11.9 m/s, off 48 in rod: 14.4 m/s (want >= 13)
+  max speed 74 m/s (Mach 0.21), max accel 10.6 g
+  apogee 289 m (947 ft) at 8.2 s
+  coast to apogee 5.8 s -> use delay E12-6
+  descent (259 g): 12" 8.4 m/s, 15" 6.7 m/s, 18" 5.6 m/s, 24" 4.2 m/s
